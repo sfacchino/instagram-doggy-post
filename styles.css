@@ -1,42 +1,78 @@
 body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
-    background-color: #FFB763;
-    height: 100vh;
-    font-family: "roboto";
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: #ffb763;
+	height: 100vh;
+	font-family: "roboto";
+	margin: 0;
+	padding: 20px 0px;
 }
 main {
-    background-color: white;
-    width: 30%;
-    border-radius: 10px;
+	background-color: white;
+	width: 30%;
+	border-radius: 10px;
 }
 .doggy {
-    width: 100%;
+	width: 100%;
+	display: block;
+	height: 437px;
+	object-fit: cover;
 }
 .top {
-    display: flex;
-    justify-content: start;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 15px 18px;
+}
+.doggg {
+	font-size: 16px;
+}
+.left {
+	display: flex;
+	align-items: center;
+	gap: 10px;
 }
 .vct1 {
-    display: flex;
-    justify-content: center;
-    align-items: right;
+	display: flex;
+	justify-content: center;
+	align-items: right;
 }
 .chiens {
-    width: 44px;
-    height: 44px;
-    border-radius: 999px;
-    object-fit: cover;
+	width: 44px;
+	height: 44px;
+	border-radius: 999px;
+	object-fit: cover;
 }
 .sharewith {
-background-color: #1FA1FF;
-display: flex;
-color: white;
+	background-color: #1fa1ff;
+	display: flex;
+	justify-content: space-between;
+	color: white;
+	padding: 0px 10px;
 }
 .vct7 {
-    display: flex;
-    justify-content: center;
-    align-items: right;
+	display: flex;
+	justify-content: center;
+	align-items: right;
+}
+.bottom {
+	display: flex;
+	justify-content: space-between;
+}
+.leftbottom {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+.favoris {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.end {
+	padding: 24px 18px;
+}
+h2 {
+	font-size: 16px;
 }
