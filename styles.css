@@ -1,0 +1,33 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    background-color: #FFB763;
+    height: 100vh;
+    font-family: "roboto";
+}
+main {
+    background-color: white;
+    width: 30%;
+}
+.doggy {
+    width: 100%;
+}
+.top {
+    display: flex;
+    justify-content: start;
+}
+.vct1 {
+    display: flex;
+    justify-content: center;
+    align-items: right;
+}
+.chiens {
+    border-radius: 999px;
+}
+.sharewith {
+background-color: #1FA1FF;
+display: flex;
+color: white;
+}
